@@ -58,6 +58,19 @@ It can also be used as a **template for real hospital or clinic websites**.
 
 ---
 
+
+## 🚀 Live Demo
+
+Visit the live website:
+
+🌐 https://jamal-hashim.github.io/school/
+
+---
+
+🌐 Portfolio: https://jamal-hashim.github.io/jh-portfolio/  
+📧 Email: jamalhashim9151@gmail.com
+
+
 ## 👨‍💻 Author
 
 **Jamal Hashim**
