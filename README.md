@@ -63,7 +63,7 @@ It can also be used as a **template for real hospital or clinic websites**.
 
 Visit the live website:
 
-🌐 https://jamal-hashim.github.io/school/
+🌐 https://jamal-hashim.github.io/hospital/
 
 ---
 
